@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>EarnTaski5</title>
+
+<style>
+body{
+font-family: Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+.card{
+background:#1e293b;
+margin:20px;
+padding:20px;
+border-radius:12px;
+}
+
+button{
+padding:10px 20px;
+background:#22c55e;
+border:none;
+color:white;
+font-size:16px;
+border-radius:6px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>💰 EarnTaski5</h1>
+
+<div class="card">
+<h2>Total Income</h2>
+<h3 id="money">0 Tk</h3>
+</div>
+
+<div class="card">
+<p>Watch Video Task</p>
+<button onclick="addMoney(5)">Complete +5</button>
+</div>
+
+<div class="card">
+<p>Share Link Task</p>
+<button onclick="addMoney(10)">Complete +10</button>
+</div>
+
+<script>
+let money = 0;
+
+function addMoney(amount){
+money += amount;
+document.getElementById("money").innerText = money + " Tk";
+}
+</script>
+
+</body>
+</html>
